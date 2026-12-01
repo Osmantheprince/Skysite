@@ -118,3 +118,51 @@ if (year) year.textContent = new Date().getFullYear();
   }, { rootMargin: "400px 0px" });
   [].forEach.call(frames, function (f) { io.observe(f); });
 })();
+
+// Kontaktlinje nederst: dukker opp når man har scrollet, skjules ved bunnteksten og på kontaktsiden.
+(function () {
+  if (/^\/kontakt\/?$/.test(location.pathname)) return;
+  var foot = document.querySelector(".glass-footer");
+  if (!foot) return;
+  try { if (sessionStorage.getItem("ctaLukket")) return; } catch (e) {}
+  var bar = document.createElement("div");
+  bar.className = "cta-bar";
+  bar.setAttribute("role", "region");
+  bar.setAttribute("aria-label", "Få et gratis forslag");
+  bar.innerHTML =
+    '<form action="/kontakt/" method="get">' +
+      '<label class="field"><span class="badge" aria-hidden="true"><img src="/logo.svg" alt="" width="30" height="30"></span>' +
+      '<input name="bedrift" type="text" placeholder="Navn på bedriften din" autocomplete="organization" aria-label="Navn på bedriften din"></label>' +
+      '<button type="submit">Få <span class="long">gratis </span>forslag →</button>' +
+      '<button type="button" class="x" aria-label="Lukk">×</button>' +
+    '</form>';
+  document.body.appendChild(bar);
+  var inp = bar.querySelector("input");
+  if (window.matchMedia && matchMedia("(max-width:640px)").matches) inp.placeholder = "Din bedrift";
+  var nearFoot = false, closed = false;
+  function update() {
+    var show = !closed && !nearFoot && window.scrollY > 500;
+    bar.classList.toggle("show", show);
+    document.body.style.paddingBottom = show ? bar.offsetHeight + "px" : "";
+  }
+  if ("IntersectionObserver" in window) {
+    new IntersectionObserver(function (es) { nearFoot = es[0].isIntersecting; update(); }).observe(foot);
+  }
+  window.addEventListener("scroll", update, { passive: true });
+  bar.querySelector(".x").addEventListener("click", function () {
+    closed = true; update();
+    try { sessionStorage.setItem("ctaLukket", "1"); } catch (e) {}
+  });
+  update();
+})();
+
+// Fyll inn bedriftsnavnet i kontaktskjemaet når man kommer fra kontaktlinjen.
+(function () {
+  var form = document.getElementById("kontaktskjema");
+  if (!form || !window.URLSearchParams) return;
+  var b = new URLSearchParams(location.search).get("bedrift");
+  if (!b) return;
+  if (form.Bedrift) form.Bedrift.value = b.slice(0, 120);
+  if (form.Behov) { for (var i = 0; i < form.Behov.options.length; i++) { if (/ny nettside/i.test(form.Behov.options[i].text)) { form.Behov.selectedIndex = i; break; } } }
+  var name = form.Navn; if (name) setTimeout(function () { name.focus({ preventScroll: true }); form.scrollIntoView({ block: "start" }); }, 50);
+})();
