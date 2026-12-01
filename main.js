@@ -133,12 +133,15 @@ if (year) year.textContent = new Date().getFullYear();
     '<form action="/kontakt/" method="get">' +
       '<label class="field"><span class="badge" aria-hidden="true"><img src="/logo.svg" alt="" width="30" height="30"></span>' +
       '<input name="bedrift" type="text" placeholder="Navn på bedriften din" autocomplete="organization" aria-label="Navn på bedriften din"></label>' +
-      '<button type="submit">Få <span class="long">gratis </span>forslag →</button>' +
+      '<button type="submit"><span class="d">Få <span class="long">gratis </span>forslag →</span><span class="m">Forslag →</span></button>' +
+      '<a class="sms" href="sms:+4748427504?&body=Hei!%20Jeg%20vil%20gjerne%20h%C3%B8re%20mer%20om%20en%20nettside." aria-label="Send SMS til 484 27 504" title="Send SMS">' +
+        '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>' +
+        '<span class="long">SMS</span></a>' +
       '<button type="button" class="x" aria-label="Lukk">×</button>' +
     '</form>';
   document.body.appendChild(bar);
   var inp = bar.querySelector("input");
-  if (window.matchMedia && matchMedia("(max-width:640px)").matches) inp.placeholder = "Din bedrift";
+  if (window.matchMedia && matchMedia("(max-width:640px)").matches) inp.placeholder = matchMedia("(max-width:400px)").matches ? "Bedrift" : "Din bedrift";
   var nearFoot = false, closed = false;
   function update() {
     var show = !closed && !nearFoot && window.scrollY > 500;
