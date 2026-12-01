@@ -16,7 +16,7 @@ Nettsider for lokale bedrifter. Live på **https://skysite.no**.
 | Personvern | `personvern.html` |
 | Feilside | `404.html` |
 | Guider (artikler) | `guider/` (oversikt + én mappe per artikkel) |
-| Landingssider (søk) | `nettside-sandnes/`, `nettside-frisor/`, `nettside-restaurant/`, `nettside-handverker/` |
+| Landingssider (søk) | `nettside-sandnes/`, `nettside-frisor/`, `nettside-restaurant/`, `nettside-handverker/`, `nettside-stavanger/`, `nettside-sola/`, `nettside-bryne/` |
 
 Eksempelsidene som vises under «Eksempler» ligger i `eksempel/` (`rorlegger/`, `frisor/`, `fastfood/`). De er oppdiktede bedrifter.
 
