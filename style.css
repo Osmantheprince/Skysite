@@ -566,3 +566,10 @@
   .guide-list .go{display:inline-block;margin-top:.6rem;font-weight:650}
   @media (max-width:640px){.prose table{font-size:.9rem}.prose th,.prose td{padding:.55rem .45rem}}
   @media (prefers-reduced-motion:reduce){.guide-list a{transition:none}.guide-list a:hover{transform:none}}
+
+  .guide-list h3{font-size:1.15rem;margin:0 0 .35rem;letter-spacing:-.01em;line-height:1.25}
+  .guide-grid{max-width:none;grid-template-columns:repeat(3,1fr);margin-top:2.2rem}
+  .guide-grid a{height:100%;display:flex;flex-direction:column}
+  .guide-grid .go{margin-top:auto;padding-top:.8rem}
+  .more-guides{margin-top:1.4rem;font-weight:650}
+  @media (max-width:900px){.guide-grid{grid-template-columns:1fr}}
