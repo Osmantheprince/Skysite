@@ -126,3 +126,16 @@ legend{font-weight:600;font-size:.95rem;padding:0;margin-bottom:.45rem}
 @media (prefers-reduced-motion:reduce){.spin{animation-duration:2.4s}.tool-index a:hover{transform:none}}
 @media (prefers-reduced-transparency:reduce){.tool,.tool-index a{background:var(--paper);-webkit-backdrop-filter:none;backdrop-filter:none}}
 .msg.err a{color:#8E2318;font-weight:700}
+
+/* Resultat og forslag på e-post, vises etter nettside-sjekken */
+.lead-form{margin-top:1.6rem;border:1px solid var(--line);gap:1rem}
+.lead-form[hidden],.lead-form [hidden]{display:none!important}
+.lead-form h3{font-size:1.2rem;letter-spacing:-.01em}
+.lead-form .lead-intro{color:var(--muted);margin-top:-.4rem}
+.lead-row{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.lead-form label{font-weight:600}
+.lead-form .consent{display:flex;gap:.7rem;align-items:flex-start;font-weight:400;color:var(--muted);font-size:.95rem;line-height:1.45}
+.lead-form .consent input{width:20px;height:20px;flex:0 0 auto;margin:.1rem 0 0;padding:0;accent-color:var(--ink)}
+.lead-form .consent a{color:var(--ink)}
+.lead-form .btn{justify-self:start}
+@media (max-width:640px){.lead-row{grid-template-columns:1fr}.lead-form .btn{justify-self:stretch}}

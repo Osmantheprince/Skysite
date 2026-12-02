@@ -175,11 +175,55 @@
       out.appendChild(box);
 
       var cta = el("p", "out-cta");
-      cta.appendChild(document.createTextNode("Vil du ha hjelp med å fikse dette? "));
-      var a = el("a", null, "Ta kontakt"); a.href = "/kontakt/"; cta.appendChild(a);
-      cta.appendChild(document.createTextNode(", så går vi gjennom resultatet med deg gratis."));
+      cta.appendChild(document.createTextNode("Vil du ha hjelp med å fikse dette? Få resultatet på e-post under, eller "));
+      var a = el("a", null, "ta kontakt"); a.href = "/kontakt/"; cta.appendChild(a);
+      cta.appendChild(document.createTextNode("."));
       out.appendChild(cta);
+
+      // Fyll inn skjemaet for resultat på e-post, og vis det.
+      var lead = $("#lead-form");
+      if (lead) {
+        var sum = CATS.map(function (c) {
+          var cat = lh.categories[c[0]];
+          return cat && cat.score != null ? c[1] + " " + Math.round(cat.score * 100) : null;
+        }).filter(Boolean).join(", ");
+        var lcp = lh.audits["largest-contentful-paint"];
+        if (lcp && lcp.displayValue) sum += ". Største innhold vises etter " + lcp.displayValue;
+        lead.Nettside.value = url;
+        lead.Resultat.value = (strategy === "mobile" ? "Mobil: " : "PC: ") + sum + ".";
+        lead.subject.value = "Ny forespørsel fra nettside-sjekken: " + new URL(url).hostname;
+        lead.hidden = false;
+      }
     }
+  })();
+
+  // ---------- 1b. Resultat og forslag på e-post (med samtykke) ----------
+  (function () {
+    var form = $("#lead-form"); if (!form) return;
+    var status = $("#lead-status");
+    var btn = form.querySelector("button");
+    function show(type, msg) { status.className = "status " + type; status.textContent = msg; }
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (form.botcheck.checked) return;
+      if (!form.email.value || !form.email.checkValidity()) { show("err", "Skriv inn en gyldig e-postadresse."); form.email.focus(); return; }
+      if (!form.Samtykke.checked) { show("err", "Kryss av for at vi kan sende deg resultatet på e-post."); return; }
+      var captcha = form.querySelector("[name=h-captcha-response]");
+      if (captcha && !captcha.value) { show("err", "Kryss av i boksen «Jeg er et menneske» først."); return; }
+      form["Samtykke gitt"].value = new Date().toLocaleString("nb-NO", { timeZone: "Europe/Oslo" }) + " via skysite.no/verktoy";
+      btn.disabled = true; btn.textContent = "Sender …";
+      var ctrl = window.AbortController ? new AbortController() : null;
+      var timer = ctrl && setTimeout(function () { ctrl.abort(); }, 20000);
+      fetch(form.action, { method: "POST", headers: { "Accept": "application/json" }, body: new FormData(form), signal: ctrl ? ctrl.signal : undefined })
+        .then(function (r) { return r.json().then(function (d) { if (!r.ok || !d.success) throw d; }); })
+        .then(function () {
+          track("resultat på e-post");
+          form.querySelectorAll("input:not([type=hidden]), .lead-row, .consent, .h-captcha, button, .lead-intro").forEach(function (n) { n.hidden = true; });
+          show("ok", "Takk! Vi sender deg resultatet og et forslag innen én virkedag.");
+        })
+        .catch(function (d) { if (window.console) console.error("Web3Forms:", d); show("err", "Det gikk ikke å sende. Send e-post til post@skysite.no eller ring 484 27 504."); })
+        .finally(function () { clearTimeout(timer); btn.disabled = false; btn.textContent = "Send meg resultatet"; if (window.hcaptcha) try { hcaptcha.reset(); } catch (x) {} });
+    });
   })();
 
   // ---------- 2. Google-forhåndsvisning ----------

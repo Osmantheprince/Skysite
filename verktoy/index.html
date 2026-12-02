@@ -42,7 +42,7 @@
 <link rel="preload" href="/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link href="/fonts/fonts.css" rel="stylesheet">
 <link href="/style.css?v=20261202a" rel="stylesheet">
-<link href="/verktoy/verktoy.css" rel="stylesheet">
+<link href="/verktoy/verktoy.css?v=20261202a" rel="stylesheet">
 </head>
 <body>
 <a class="skip" href="#innhold">Hopp til innholdet</a>
@@ -104,6 +104,34 @@
         <p class="fine">Adressen sendes til Google for å bli målt. Det tar vanligvis 15–40 sekunder.</p>
       </form>
       <div class="tool-out" id="sjekk-out" aria-live="polite"></div>
+
+      <!-- Vises først når målingen er ferdig. Samtykket gjør at vi lovlig kan sende resultatet og et forslag på e-post. -->
+      <form class="lead-form" id="lead-form" action="https://api.web3forms.com/submit" method="POST" hidden>
+        <h3>Få resultatet og et gratis forslag på e-post</h3>
+        <p class="lead-intro">Vi ser over siden din og sender deg resultatet, hva vi ville fikset først, og et gratis forslag til en raskere side. Det er helt uforpliktende.</p>
+        <input type="hidden" name="access_key" value="77493674-9b27-4b63-ae31-84d9e9dac72b">
+        <input type="hidden" name="subject" value="Ny forespørsel fra nettside-sjekken">
+        <input type="hidden" name="from_name" value="skysite.no – nettside-sjekk">
+        <input type="hidden" name="Nettside" value="">
+        <input type="hidden" name="Resultat" value="">
+        <input type="hidden" name="Samtykke gitt" value="">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <div class="lead-row">
+          <label>E-post
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label>Bedrift <span class="opt">(valgfritt)</span>
+            <input type="text" name="Bedrift" autocomplete="organization">
+          </label>
+        </div>
+        <label class="consent">
+          <input type="checkbox" name="Samtykke" value="Ja" required>
+          <span>Ja, Skysite kan sende meg resultatet og et forslag til nettside på e-post. Jeg kan når som helst svare «nei takk». <a href="/personvern.html">Personvern</a></span>
+        </label>
+        <div class="h-captcha" data-captcha="true"></div>
+        <button class="btn btn-sun" type="submit">Send meg resultatet</button>
+        <p class="status" id="lead-status" role="status"></p>
+      </form>
     </section>
 
     <!-- 2 Google-forhåndsvisning -->
@@ -277,7 +305,8 @@
 </footer>
 
 <script src="/main.js?v=20261201b" defer></script>
-<script src="/verktoy/verktoy.js?v=20261126b" defer></script>
+<script src="/verktoy/verktoy.js?v=20261202a" defer></script>
+<script src="https://web3forms.com/client/script.js" async defer></script>
 <script src="/analytics.js" defer></script>
 </body>
 </html>
