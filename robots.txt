@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /forslag/
 
 Sitemap: https://skysite.no/sitemap.xml

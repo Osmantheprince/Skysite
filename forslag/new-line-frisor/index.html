@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forslag til nettside: New Line Frisør – laget av Skysite</title>
+<meta name="description" content="Et uforpliktende forslag til nettside for New Line Frisør, laget av Skysite.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="/logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#16130f">
+<link href="/fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--dark:#16130f;--dark2:#221d17;--gold:#c9a25b;--gold2:#e7cf9f;--paper:#faf7f2;--ink:#1b1712;--muted:#6f665a;--line:#e8e1d4}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3{font-family:'Schibsted Grotesk',Inter,sans-serif;letter-spacing:-.02em;line-height:1.08}
+.note{position:sticky;top:0;z-index:10;background:#2a5bd7;color:#fff;font-size:13px;text-align:center;padding:.45rem 1rem}
+.note b{font-weight:700}
+.wrap{max-width:1080px;margin:0 auto;padding:0 1.25rem}
+
+.top{background:var(--dark);color:#f3ece0}
+.nav{display:flex;justify-content:space-between;align-items:center;padding-top:1.1rem;padding-bottom:1.1rem}
+.logo{font-family:'Schibsted Grotesk',sans-serif;font-weight:800;font-size:1.25rem;letter-spacing:.14em;text-decoration:none}
+.logo span{color:var(--gold)}
+.links{display:flex;gap:1.6rem;font-size:.93rem;align-items:center;color:#cfc5b4}
+.links a{text-decoration:none}
+.btn{display:inline-flex;align-items:center;gap:.5rem;text-decoration:none;font-weight:700;padding:.95rem 1.4rem;border-radius:999px;white-space:nowrap}
+.btn-g{background:var(--gold);color:var(--dark)}
+.btn-l{border:1.5px solid #4a4136;color:#f3ece0}
+.links .btn{padding:.6rem 1.1rem}
+
+.hero{background:var(--dark);color:#f3ece0;padding:3rem 0 5rem;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;right:-120px;top:-80px;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(201,162,91,.28),transparent 65%)}
+.hero .wrap{display:grid;grid-template-columns:1.2fr .8fr;gap:3rem;align-items:center;position:relative;z-index:1}
+.stars{display:inline-flex;align-items:center;gap:.5rem;background:var(--dark2);border:1px solid #3a3229;border-radius:999px;padding:.4rem .9rem;font-size:.9rem;color:#e9dfcd}
+.stars b{color:var(--gold2);letter-spacing:.1em}
+.hero h1{font-size:clamp(2.5rem,6vw,4.4rem);margin:1.2rem 0 1rem}
+.hero h1 em{font-style:normal;color:var(--gold)}
+.hero p{color:#cfc5b4;font-size:1.1rem;max-width:40ch}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.open{background:var(--paper);color:var(--ink);border-radius:22px;padding:1.6rem;box-shadow:0 30px 60px -25px rgba(0,0,0,.6)}
+.open h2{font-size:1.2rem;display:flex;align-items:center;gap:.5rem}
+.dot{width:9px;height:9px;border-radius:50%;background:#2f9e5b;box-shadow:0 0 0 4px rgba(47,158,91,.18)}
+.open .sub{color:var(--muted);font-size:.9rem;margin:.2rem 0 1rem}
+.hours{list-style:none;font-size:.95rem}
+.hours li{display:flex;justify-content:space-between;padding:.45rem 0;border-bottom:1px solid var(--line)}
+.hours li:last-child{border:0}
+.hours .closed{color:var(--muted)}
+.drop{margin-top:1rem;background:#f1e7d5;border-radius:12px;padding:.8rem 1rem;font-size:.9rem}
+.drop b{display:block}
+
+section{padding:4.5rem 0}
+.kicker{color:#9a7633;font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase}
+h2.t{font-size:clamp(1.8rem,3.4vw,2.6rem);margin:.4rem 0 2rem;max-width:20ch}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem}
+.svc{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.5rem;transition:transform .2s}
+.svc:hover{transform:translateY(-3px)}
+.svc .ic{width:44px;height:44px;border-radius:12px;background:var(--dark);display:grid;place-items:center;margin-bottom:1rem}
+.svc h3{font-size:1.15rem;margin-bottom:.3rem}
+.svc p{color:var(--muted);font-size:.94rem}
+.svc .pr{display:block;margin-top:.9rem;font-weight:700;color:#9a7633;font-size:.9rem}
+.why{background:var(--dark);color:#f3ece0}
+.why .kicker{color:var(--gold)}
+.why h2.t{color:#fff}
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.points div{border-top:2px solid var(--gold);padding-top:1rem}
+.points b{display:block;font-size:1.15rem;color:#fff;margin-bottom:.3rem}
+.points p{color:#cfc5b4;font-size:.95rem}
+.find{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:stretch}
+.map{border-radius:18px;background:linear-gradient(135deg,#e9e1d2 25%,#e2d8c6 25%,#e2d8c6 50%,#e9e1d2 50%,#e9e1d2 75%,#e2d8c6 75%);background-size:40px 40px;min-height:260px;position:relative;border:1px solid var(--line)}
+.pin{position:absolute;left:50%;top:45%;transform:translate(-50%,-100%);background:var(--dark);color:#fff;font-weight:700;font-size:.85rem;padding:.5rem .8rem;border-radius:10px;white-space:nowrap}
+.pin:after{content:"";position:absolute;left:50%;bottom:-6px;width:12px;height:12px;background:var(--dark);transform:translateX(-50%) rotate(45deg)}
+.info{background:#fff;border:1px solid var(--line);border-radius:18px;padding:1.8rem}
+.info dl{display:grid;grid-template-columns:auto 1fr;gap:.8rem 1.4rem;font-size:.98rem}
+.info dt{color:var(--muted)}
+.info dd{font-weight:600}
+.info .btn{margin-top:1.4rem}
+footer{background:var(--dark);color:#a99f8f;padding:2rem 0;font-size:.88rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.bar{display:none}
+@media (max-width:820px){
+  .links a:not(.btn){display:none}
+  .hero{padding:2rem 0 3.5rem}
+  .hero .wrap{grid-template-columns:1fr;gap:2rem}
+  .grid,.points,.find{grid-template-columns:1fr}
+  section{padding:3rem 0}
+  body{padding-bottom:76px}
+  .bar{display:flex;gap:.5rem;position:fixed;left:0;right:0;bottom:0;padding:.7rem;background:rgba(22,19,15,.95);z-index:9}
+  .bar a{flex:1;justify-content:center}
+}
+</style>
+</head>
+<body>
+<div class="note"><b>Forslag fra Skysite</b> – uforpliktende utkast, ikke New Line Frisørs offisielle side. Tekst og bilder tilpasses sammen med dere.</div>
+
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="#">NEW <span>LINE</span></a>
+  <nav class="links"><a href="#tjenester">Tjenester</a><a href="#hvorfor">Om oss</a><a href="#finn-oss">Finn oss</a><a class="btn btn-g" href="tel:+4799878923">Ring oss</a></nav>
+</div></header>
+
+<main>
+<div class="hero"><div class="wrap">
+  <div>
+    <span class="stars"><b>★★★★★</b> 5,0 på Google · 890+ anmeldelser</span>
+    <h1>Frisør midt i <em>Stavanger sentrum</em></h1>
+    <p>Klipp, skjegg og farge for hele familien på Nytorget. Kom innom uten timebestilling, eller ring så holder vi av en plass.</p>
+    <div class="cta"><a class="btn btn-g" href="tel:+4799878923">Ring 998 78 923</a><a class="btn btn-l" href="#finn-oss">Veibeskrivelse</a></div>
+  </div>
+  <aside class="open">
+    <h2><span class="dot"></span>Åpningstider</h2>
+    <p class="sub">Nytorget 8, 4013 Stavanger</p>
+    <ul class="hours">
+      <li><span>Mandag–fredag</span><b>09–19</b></li>
+      <li><span>Lørdag</span><b>09–18</b></li>
+      <li class="closed"><span>Søndag</span><span>Stengt</span></li>
+    </ul>
+    <div class="drop"><b>Drop-in hele dagen</b>Kom innom når det passer deg.</div>
+  </aside>
+</div></div>
+
+<section id="tjenester"><div class="wrap">
+  <p class="kicker">Tjenester</p>
+  <h2 class="t">Alt du trenger, på ett sted</h2>
+  <div class="grid">
+    <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9a25b" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></svg></div><h3>Herreklipp</h3><p>Fade, klassisk klipp eller noe nytt. Vi hører på hva du vil ha.</p><span class="pr">Pris fylles inn</span></div>
+    <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9a25b" stroke-width="2"><path d="M12 3c-4 0-7 3-7 8 0 4 2 7 2 10h10c0-3 2-6 2-10 0-5-3-8-7-8z"/></svg></div><h3>Dameklipp og krøller</h3><p>Klipp, styling og stell av krøllete hår.</p><span class="pr">Pris fylles inn</span></div>
+    <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9a25b" stroke-width="2"><circle cx="12" cy="8" r="4"/><path d="M5 21c1-4 4-6 7-6s6 2 7 6"/></svg></div><h3>Barneklipp</h3><p>Rolig og trygg første klipp for de minste.</p><span class="pr">Pris fylles inn</span></div>
+    <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9a25b" stroke-width="2"><path d="M6 10c0 6 3 10 6 10s6-4 6-10"/><path d="M9 13h6"/></svg></div><h3>Skjegg</h3><p>Trim, form og skarpe linjer.</p><span class="pr">Pris fylles inn</span></div>
+    <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9a25b" stroke-width="2"><path d="M12 3v6M8 9h8l-1 12H9z"/></svg></div><h3>Farge</h3><p>Hel farge, striper og fargekorrigering.</p><span class="pr">Pris fylles inn</span></div>
+    <div class="svc"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#c9a25b" stroke-width="2"><path d="M4 12h16M4 8c4-3 12-3 16 0"/></svg></div><h3>Bryn</h3><p>Forming av øyenbryn.</p><span class="pr">Pris fylles inn</span></div>
+  </div>
+</div></section>
+
+<section class="why" id="hvorfor"><div class="wrap">
+  <p class="kicker">Hvorfor New Line</p>
+  <h2 class="t">Derfor kommer folk tilbake</h2>
+  <div class="points">
+    <div><b>5,0 på Google</b><p>Snitt på 5,0 fra over 890 anmeldelser.</p></div>
+    <div><b>Ingen timebestilling</b><p>Drop-in hele dagen, midt i sentrum.</p></div>
+    <div><b>For hele familien</b><p>Fra første barneklipp til skjegg og farge.</p></div>
+  </div>
+</div></section>
+
+<section id="finn-oss"><div class="wrap">
+  <p class="kicker">Finn oss</p>
+  <h2 class="t">Midt på Nytorget</h2>
+  <div class="find">
+    <div class="map" aria-hidden="true"><span class="pin">New Line Frisør</span></div>
+    <div class="info">
+      <dl>
+        <dt>Adresse</dt><dd>Nytorget 8, 4013 Stavanger</dd>
+        <dt>Telefon</dt><dd><a href="tel:+4799878923">998 78 923</a></dd>
+        <dt>Åpent</dt><dd>Man–fre 09–19, lør 09–18</dd>
+      </dl>
+      <a class="btn btn-g" href="https://www.google.com/maps/search/?api=1&query=New+Line+Fris%C3%B8r+Nytorget+8+Stavanger">Åpne i Google Maps</a>
+    </div>
+  </div>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>New Line Frisør AS · Nytorget 8, Stavanger · Org.nr. 999 591 019</span><span>Forslag laget av <a href="https://skysite.no">Skysite</a></span></div></footer>
+<div class="bar"><a class="btn btn-g" href="tel:+4799878923">Ring</a><a class="btn btn-l" href="https://www.google.com/maps/search/?api=1&query=New+Line+Fris%C3%B8r+Nytorget+8+Stavanger">Veibeskrivelse</a></div>
+</body>
+</html>
