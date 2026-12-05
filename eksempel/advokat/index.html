@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Berg &amp; Lie Advokatfirma – eksempel på nettside fra Skysite</title>
+<meta name="description" content="Et oppdiktet eksempel som viser hvordan en nettside for et advokatfirma kan se ut.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../../logo.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1f2a24">
+<link href="../../fonts/fonts.css" rel="stylesheet">
+<style>
+:root{--dark:#1f2a24;--gold:#a8843f;--gold-d:#8a6a2c;--paper:#f7f5f0;--ink:#1d1d1b;--muted:#5d5a52;--line:#e4dfd3}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif}
+a{color:inherit}
+h1,h2,h3,.serif{font-family:Georgia,'Times New Roman',serif;font-weight:700;line-height:1.15;color:var(--dark)}
+.note{background:#000;color:#fff;font-size:12px;text-align:center;padding:.3rem}
+.wrap{max-width:1120px;margin:0 auto;padding:0 1.25rem}
+.top{background:var(--dark);color:#e9e3d3}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1.15rem 0}
+.logo{font-family:Georgia,serif;font-size:1.15rem;letter-spacing:.12em;text-decoration:none;color:#f1ecdf}
+.links{display:flex;gap:1.8rem;font-size:.92rem;align-items:center;opacity:.9}
+.links a{text-decoration:none}
+.btn{display:inline-block;text-decoration:none;font-weight:600;padding:.85rem 1.4rem;border-radius:3px;font-size:.95rem}
+.btn-g{background:var(--gold-d);color:#fff}
+.btn-l{border:1px solid var(--dark);color:var(--dark)}
+.links .btn{padding:.55rem 1rem}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:3.5rem;align-items:center;padding:4.5rem 0}
+.hero .eye{font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-d);font-weight:700}
+.hero h1{font-size:clamp(2.2rem,4.6vw,3.5rem);margin:1rem 0 1.1rem}
+.hero p{color:var(--muted);font-size:1.08rem;max-width:44ch}
+.cta{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.8rem}
+.areas{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.area{background:#fff;border:1px solid var(--line);border-radius:4px;padding:1.2rem}
+.area h3{font-size:1.05rem;margin-bottom:.25rem}
+.area p{font-size:.88rem;color:var(--muted)}
+section{padding:4rem 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:2rem}
+.people{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.person{background:#fff;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.ph{height:170px;background:linear-gradient(160deg,#d9d3c4,#b9b09b);display:grid;place-items:center;font-family:Georgia,serif;font-size:2.4rem;color:#fff}
+.person div:last-child{padding:1rem 1.2rem}
+.person b{display:block;font-family:Georgia,serif;font-size:1.1rem;color:var(--dark)}
+.person span{font-size:.88rem;color:var(--muted)}
+.band{background:var(--dark);color:#e9e3d3;border:0}
+.band .wrap{display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.band h2{color:#fff;margin:0;max-width:24ch}
+.band p{opacity:.8;margin-top:.5rem}
+footer{padding:2rem 0;font-size:.88rem;color:var(--muted)}
+footer .wrap{display:flex;justify-content:space-between;gap:1.5rem;flex-wrap:wrap}
+@media (max-width:820px){
+  .links a:not(.btn){display:none}
+  .hero{grid-template-columns:1fr;padding:2.5rem 0;gap:2rem}
+  .people{grid-template-columns:1fr}
+  section{padding:3rem 0}
+}
+</style>
+</head>
+<body>
+<div class="note">Eksempel – oppdiktet bedrift, laget av Skysite</div>
+<header class="top"><div class="wrap nav">
+  <a class="logo" href="#">BERG &amp; LIE</a>
+  <nav class="links"><a href="#fag">Fagområder</a><a href="#folk">Advokater</a><a href="#kontakt">Kontakt</a><a class="btn btn-g" href="#kontakt">Bestill time</a></nav>
+</div></header>
+
+<main>
+<div class="wrap hero">
+  <div>
+    <p class="eye">Advokatfirma i Stavanger</p>
+    <h1>Juridisk rådgivning med kvalitet og integritet</h1>
+    <p>Vi hjelper privatpersoner og bedrifter med kontrakter, arbeidsrett, eiendom og arv. Første samtale er uforpliktende.</p>
+    <div class="cta"><a class="btn btn-g" href="#kontakt">Bestill konsultasjon</a><a class="btn btn-l" href="#fag">Våre fagområder</a></div>
+  </div>
+  <div class="areas" id="fag">
+    <div class="area"><h3>Arbeidsrett</h3><p>Oppsigelse, avskjed og arbeidsavtaler</p></div>
+    <div class="area"><h3>Eiendom</h3><p>Kjøp, salg og mangler ved bolig</p></div>
+    <div class="area"><h3>Kontrakter</h3><p>Avtaler, forhandling og tvister</p></div>
+    <div class="area"><h3>Arv og familie</h3><p>Testament, skifte og samboeravtaler</p></div>
+  </div>
+</div>
+
+<section id="folk"><div class="wrap">
+  <h2>Advokatene</h2>
+  <div class="people">
+    <div class="person"><div class="ph">KB</div><div><b>Kari Berg</b><span>Partner · Arbeidsrett</span></div></div>
+    <div class="person"><div class="ph">ML</div><div><b>Martin Lie</b><span>Partner · Eiendom og kontrakter</span></div></div>
+    <div class="person"><div class="ph">SA</div><div><b>Sara Aas</b><span>Advokat · Arv og familie</span></div></div>
+  </div>
+</div></section>
+
+<section class="band" id="kontakt"><div class="wrap">
+  <div><h2>Trenger du råd? Ring oss for en uforpliktende prat.</h2><p>Mandag–fredag 08–16 · 51 00 00 00</p></div>
+  <a class="btn btn-g" href="#">Bestill konsultasjon</a>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>Berg &amp; Lie Advokatfirma AS · Kongsgårdbakken 1, 4005 Stavanger</span><span>Org.nr. 000 000 000</span></div></footer>
+</body>
+</html>
