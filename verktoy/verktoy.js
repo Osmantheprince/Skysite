@@ -306,7 +306,6 @@
       out.appendChild(el("p", "rc-tag", p.tag));
       var big = el("p", "rc-big"); big.appendChild(el("span", null, nok.format(p.pris))); big.appendChild(document.createTextNode(" kr")); out.appendChild(big);
       out.appendChild(el("p", "rc-sub", "+ " + p.mnd + " kr/mnd for drift, domene og endringer"));
-      out.appendChild(el("p", "rc-sub", "Første år totalt: " + kr(p.pris + p.mnd * 12)));
       out.appendChild(el("p", "rc-why", "Fordi du ønsker " + list(c.why) + "."));
       var ul = el("ul", "rc-list"); p.med.forEach(function (m) { ul.appendChild(el("li", null, m)); }); out.appendChild(ul);
       var a = el("a", "btn btn-sun", "Få et uforpliktende forslag"); a.href = "/kontakt/"; out.appendChild(a);
