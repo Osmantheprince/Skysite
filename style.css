@@ -467,6 +467,18 @@
   .plan-terms li{position:relative;padding-left:1.6rem;max-width:34ch}
   .plan-terms li::before{content:"";position:absolute;left:0;top:.2em;width:1.05rem;height:1.05rem;border-radius:50%;background:#E3F5EA url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2314532D' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/70% no-repeat}
   .plan-terms b{color:var(--ink)}
+  /* Garanti og SMS-endringer ved prisene */
+  .plan-perks{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.4rem 0 0}
+  .perk{display:flex;gap:.9rem;align-items:flex-start;padding:1rem 1.2rem;border-radius:18px;background:var(--paper);border:1px solid var(--line)}
+  .perk-ic{flex:none;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--sun-tint);color:var(--ink)}
+  .perk:nth-child(2) .perk-ic{background:var(--blue-tint)}
+  .perk-ic svg{width:21px;height:21px}
+  .perk b{display:block;font-size:1.02rem}
+  .perk p{margin:.15rem 0 0;color:var(--muted);font-size:.95rem}
+  @media (max-width:720px){.plan-perks{grid-template-columns:1fr}}
+  #hele-norge .features.tiles{margin-top:2rem}
+  #hele-norge .features.tiles h3{font-size:1.08rem;line-height:1.3}
+
   #priser{scroll-margin-top:80px}
   @media (max-width:900px){.plans{grid-template-columns:1fr;max-width:480px}}
 
@@ -588,9 +600,19 @@
   .cta-bar .sms:hover{background:var(--ink);color:var(--paper)}
   .cta-bar .x{flex:none;width:40px;height:40px;border:0;background:transparent;color:var(--muted);font-size:1.6rem;line-height:1;cursor:pointer;border-radius:6px}
   .cta-bar .x:hover{background:var(--bg);color:var(--ink)}
-  @media (max-width:640px){.cta-bar{padding-left:.6rem;padding-right:.4rem}.cta-bar form{gap:.45rem}.cta-bar .badge{width:44px}.cta-bar .badge img{width:26px;height:26px}.cta-bar input{padding:0 .6rem}.cta-bar button[type=submit]{padding:0 .9rem}.cta-bar .sms{width:48px;padding:0;justify-content:center}.cta-bar .badge{display:none}.cta-bar .x{width:30px;font-size:1.4rem}.cta-bar .long{display:none}.cta-bar .x{width:34px}}
+  .cta-bar .ring{flex:none;display:inline-flex;align-items:center;gap:.4rem;min-height:52px;padding:0 1rem;border:2px solid var(--ink);border-radius:8px;color:var(--paper);font-weight:700;text-decoration:none;background:var(--ink)}
+  .cta-bar .ring:hover{background:#000}
+  @media (max-width:640px){
+    .cta-bar{padding-left:.6rem;padding-right:.4rem}
+    .cta-bar form{gap:.45rem}
+    .cta-bar .field{display:none}
+    .cta-bar .ring,.cta-bar .sms,.cta-bar button[type=submit]{flex:1;justify-content:center;padding:0 .5rem;font-size:1rem;min-height:50px}
+    .cta-bar .x{width:30px;font-size:1.4rem}
+    .cta-bar .long{display:none}
+    .cta-bar .ring{order:-2}.cta-bar .sms{order:-1}
+  }
   .cta-bar .m{display:none}
-  @media (max-width:420px){.cta-bar .d{display:none}.cta-bar .m{display:inline}.cta-bar button[type=submit]{padding:0 .9rem}}
+  @media (max-width:420px){.cta-bar .d{display:none}.cta-bar .m{display:inline}}
   @media (prefers-reduced-motion:reduce){.cta-bar{transition:none}}
 
   /* Guider */

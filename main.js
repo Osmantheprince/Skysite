@@ -128,15 +128,18 @@ if (year) year.textContent = new Date().getFullYear();
   var bar = document.createElement("div");
   bar.className = "cta-bar";
   bar.setAttribute("role", "region");
-  bar.setAttribute("aria-label", "Få et gratis forslag");
+  bar.setAttribute("aria-label", "Kontakt oss");
   bar.innerHTML =
     '<form action="/kontakt/" method="get">' +
       '<label class="field"><span class="badge" aria-hidden="true"><img src="/logo.svg" alt="" width="30" height="30"></span>' +
       '<input name="bedrift" type="text" placeholder="Navn på bedriften din" autocomplete="organization" aria-label="Navn på bedriften din"></label>' +
       '<button type="submit"><span class="d">Få <span class="long">gratis </span>forslag →</span><span class="m">Forslag →</span></button>' +
+      '<a class="ring" href="tel:+4748427504" aria-label="Ring 484 27 504" title="Ring 484 27 504">' +
+        '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>' +
+        '<span>Ring</span></a>' +
       '<a class="sms" href="sms:+4748427504?&body=Hei!%20Jeg%20vil%20gjerne%20h%C3%B8re%20mer%20om%20en%20nettside." aria-label="Send SMS til 484 27 504" title="Send SMS">' +
         '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>' +
-        '<span class="long">SMS</span></a>' +
+        '<span>SMS</span></a>' +
       '<button type="button" class="x" aria-label="Lukk">×</button>' +
     '</form>';
   document.body.appendChild(bar);
