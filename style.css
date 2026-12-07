@@ -879,3 +879,13 @@ body::before{background:
   linear-gradient(160deg,#F4F5F8 0%,#E6E9EF 55%,#EEF0F4 100%)}
 form.intro-card,.plan,.sit-box,.sits li,.perk,.faq-cards details,.features.tiles li,.cta-bar,.ticker{background:rgba(255,255,255,.6);border-color:rgba(255,255,255,.95)}
 .ticker svg{color:var(--ink)}
+/* Glassknapper: gjennomsiktige, med glans og lysstripe som glir over ved hover */
+.btn-ink,.btn-gold,.top .btn-sun,.hero-center .btn{position:relative;overflow:hidden;isolation:isolate;-webkit-backdrop-filter:blur(14px) saturate(170%);backdrop-filter:blur(14px) saturate(170%);transition:transform .2s ease,box-shadow .2s ease}
+.btn-ink,.top .btn-sun{background:linear-gradient(180deg,rgba(40,48,80,.88),rgba(16,21,42,.92));border:1px solid rgba(255,255,255,.22);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(0,0,0,.35),0 12px 28px -12px rgba(20,27,51,.6)}
+.btn-gold{background:linear-gradient(180deg,rgba(255,206,120,.92),rgba(255,170,50,.9));border:1px solid rgba(255,255,255,.6);color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -1px 0 rgba(180,110,0,.25),0 12px 28px -12px rgba(230,150,20,.65)}
+.btn-ink::before,.btn-gold::before,.top .btn-sun::before{content:"";position:absolute;z-index:-1;left:10%;right:10%;top:2px;height:40%;border-radius:999px;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(255,255,255,0));pointer-events:none}
+.btn-ink::after,.btn-gold::after,.top .btn-sun::after{content:"";position:absolute;z-index:-1;top:-20%;bottom:-20%;width:40%;left:-60%;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transition:left .6s ease;pointer-events:none}
+.btn-ink:hover,.btn-gold:hover,.top .btn-sun:hover{transform:translateY(-2px)}
+.btn-ink:hover::after,.btn-gold:hover::after,.top .btn-sun:hover::after{left:120%}
+.btn-ink:active,.btn-gold:active,.top .btn-sun:active{transform:translateY(0) scale(.98)}
+@media (prefers-reduced-motion:reduce){.btn-ink,.btn-gold,.top .btn-sun{transition:none}.btn-ink::after,.btn-gold::after,.top .btn-sun::after{display:none}}
