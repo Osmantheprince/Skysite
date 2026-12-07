@@ -838,3 +838,25 @@ form.intro-card,.plan,.sit-box,.sits li,.perk,.faq-cards details,.features.tiles
 .plan.plan-pop{background:rgba(255,255,255,.7);border:2px solid var(--ink)}
 .ticker{background:rgba(255,255,255,.45);border-width:1px 0;margin:2rem 0}
 .ticker svg{color:#E89B1F}
+/* Renere toppseksjon på mobil */
+@media (max-width:640px){
+  .hero-center{padding:2rem 0 2.4rem}
+  .hero-center .eyebrow{display:none}
+  .hero-center h1{font-size:clamp(2rem,9vw,2.5rem);line-height:1.08;max-width:none}
+  .hero-center .lead{font-size:1.02rem;margin-top:1rem;color:var(--muted);font-weight:400}
+  .hero-center .points{flex-direction:row;flex-wrap:wrap;justify-content:center;align-items:center;gap:.5rem;margin-top:1.4rem;max-width:none}
+  .hero-center .points li{gap:.45rem;padding:.4rem .75rem .4rem .45rem;border-radius:999px;background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.8);font-size:.88rem}
+  .hero-center .points li>div{font-size:0}
+  .hero-center .points li b{font-size:.88rem;font-weight:650}
+  .hero-center .points li a{display:none}
+  .hero-center .points .ic{width:26px;height:26px;border-radius:8px}
+  .hero-center .points .ic svg{width:15px;height:15px}
+  .hero-center .actions{margin-top:1.6rem;flex-direction:column;gap:.6rem}
+  .hero-center .actions .btn{width:100%;justify-content:center}
+  .hero-center .wrap::before{display:none}
+  .hero-center::before{width:320px;height:320px;left:-120px;top:-80px}
+  .hero-center::after{width:320px;height:320px;right:-140px;top:160px}
+  .top .brand{font-size:1.25rem;gap:.5rem}
+  .top .brand img{width:36px;height:36px}
+  .top .btn{padding:.55rem 1rem;font-size:.95rem}
+}
