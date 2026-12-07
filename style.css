@@ -923,3 +923,6 @@ main#innhold{max-width:none;margin:1rem 14px 0}
 .hero-center .actions .btn{min-height:56px;padding:0 1.8rem;font-size:1.05rem;font-weight:700}
 .btn-ink:hover,.top .btn-sun:hover{background:#000}
 .btn-gold:hover{background:#FFA726}
+.plans-facts{margin:1.6rem 0 0;font-weight:600;color:var(--ink);line-height:1.7}
+/* Fjern ikon-firkantene på undersidene, som på forsiden */
+.features .ic,.features.tiles .ic{display:none}

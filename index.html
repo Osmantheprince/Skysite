@@ -124,7 +124,7 @@
 <link rel="preload" href="/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link href="/fonts/fonts.css" rel="stylesheet">
-<link href="/style.css?v=20261208c" rel="stylesheet">
+<link href="/style.css?v=20261208d" rel="stylesheet">
 </head>
 <body>
 <a class="skip" href="#innhold">Hopp til innholdet</a>
@@ -190,7 +190,7 @@
       </div>
       <figure class="sit-visual sign-visual">
         <img class="sign-photo" src="https://images.unsplash.com/photo-1626150487045-c51ce18d9e8b?w=600&q=75&fm=webp" srcset="https://images.unsplash.com/photo-1626150487045-c51ce18d9e8b?w=600&q=75&fm=webp 600w, https://images.unsplash.com/photo-1626150487045-c51ce18d9e8b?w=900&q=75&fm=webp 900w" sizes="(max-width:900px) 90vw, 440px" width="600" height="900" alt="Smilende kvinne som peker på et skilt" loading="lazy" decoding="async">
-        <div class="sign" aria-label="Nettside innen 1 uke, fra du sier ja til siden er ute.">
+        <div class="sign" role="img" aria-label="Nettside innen 1 uke, fra du sier ja til siden er ute.">
           <div class="sign-ring sign-clock" aria-hidden="true"><svg viewBox="0 0 36 36"><circle cx="18" cy="18" r="15.5"/><path d="M18 10v8l5 3"/></svg></div>
           <p class="sign-title" aria-hidden="true"><span class="sign-big">1 uke</span>Nettside innen</p>
           <p class="sign-note" aria-hidden="true">Fra du sier ja<br>til siden er ute.</p>
@@ -227,7 +227,7 @@
   <div class="wrap proof-grid">
     <div>
       <h2 id="fart-tittel">Målt, ikke lovet</h2>
-      <p class="intro">Denne siden får 100 av 100 på alle fire målingene i Google PageSpeed Insights, målt på mobil. Sidene vi lager for kundene bygges på samme måte.</p>
+      <p class="intro">Da vi målte forsiden 7. desember 2026, fikk den 98 eller mer på alle fire målingene i Google PageSpeed Insights, målt på mobil. Sidene vi lager for kundene bygges på samme måte.</p>
       <form class="proof-form" action="/verktoy/" method="get">
         <label for="proof-url">Hvordan scorer din nettside?</label>
         <div class="proof-row">
@@ -238,10 +238,10 @@
       </form>
     </div>
     <ul class="proof-rings">
-        <li class="proof-ring" role="img" aria-label="Fart: 100 av 100"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/></svg><b>100</b><span>Fart</span></li>
-        <li class="proof-ring" role="img" aria-label="SEO: 100 av 100"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/></svg><b>100</b><span>SEO</span></li>
-        <li class="proof-ring" role="img" aria-label="Tilgjengelighet: 100 av 100"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/></svg><b>100</b><span>Tilgjengelighet</span></li>
-        <li class="proof-ring" role="img" aria-label="Sikkerhet: 100 av 100"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/></svg><b>100</b><span>Sikkerhet</span></li>
+        <li class="proof-ring"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/></svg><b>98</b><span>Fart</span></li>
+        <li class="proof-ring"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/></svg><b>100</b><span>SEO</span></li>
+        <li class="proof-ring"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/></svg><b>100</b><span>Tilgjengelighet</span></li>
+        <li class="proof-ring"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="26"/></svg><b>100</b><span>Sikkerhet</span></li>
     </ul>
   </div>
 </section>
@@ -249,22 +249,13 @@
 <section class="block" id="priser" aria-labelledby="priser-tittel">
   <div class="wrap">
     <h2 id="priser-tittel">Priser</h2>
-    <p class="intro">Tre pakker med fast pris. Du betaler én gang for siden, og en fast sum i måneden for drift, domene og endringer. Du ser et ferdig forslag før du bestemmer deg.</p>
-    <ul class="plan-terms" aria-label="Vilkår for månedsprisen">
-      <li><b>Ingen bindingstid.</b> Si opp når du vil, med én måneds varsel.</li>
-      <li><b>Domenet og siden er dine.</b> Slutter du, tar du dem med deg.</li>
-      <li><b>Månedsprisen dekker drift og domene</b>, og mindre endringer i tekst, bilder og priser.</li>
-    </ul>
-    <div class="plan-perks">
-      <div class="perk"><div><b>Fart-garanti</b><p>Minst 90 av 100 på Google PageSpeed på mobil, ellers fikser vi det gratis.</p></div></div>
-      <div class="perk"><div><b>Endringer på SMS</b><p>Send oss ny meny eller nye priser på SMS, så er det ute samme dag. Med i månedsprisen.</p></div></div>
-    </div>
+    <p class="intro">Fast pris for siden, og en fast sum i måneden for drift, domene og endringer.</p>
     <ul class="plans">
       <li class="plan">
         <h3>Start</h3>
         <p class="plan-tag">En enkel side med alt det viktigste</p>
         <p class="plan-intro">Gratis for de 5 første kundene</p>
-        <p class="plan-price"><b>0&nbsp;kr</b> <s aria-label="Vanlig pris 2 990 kr">2 990&nbsp;kr</s> én gang</p>
+        <p class="plan-price"><b>0&nbsp;kr</b> <s>2 990&nbsp;kr</s> én gang</p>
         <p class="plan-mnd">Du betaler bare 149&nbsp;kr/mnd for drift, domene og endringer</p>
         <ul class="plan-list"><li>Én side, laget for mobil først</li><li>Meny eller prisliste</li><li>Åpningstider, adresse og kart</li><li>Knapper for å ringe og sende SMS</li><li>Riktig oppsett for Google</li></ul>
       </li>
@@ -272,7 +263,7 @@
         <p class="plan-badge">Anbefalt</p><h3>Standard</h3>
         <p class="plan-tag">For de fleste bedrifter</p>
         <p class="plan-intro">Halv pris for de 5 første kundene</p>
-        <p class="plan-price"><b>2 995&nbsp;kr</b> <s aria-label="Vanlig pris 5 990 kr">5 990&nbsp;kr</s> én gang</p>
+        <p class="plan-price"><b>2 995&nbsp;kr</b> <s>5 990&nbsp;kr</s> én gang</p>
         <p class="plan-mnd">+ 249&nbsp;kr/mnd for drift, domene og endringer</p>
         <ul class="plan-list"><li>Alt i Start</li><li>Opptil fem sider</li><li>Bestillingsknapper til Wolt, foodora eller timebestilling</li><li>Bildegalleri</li><li>Kontaktskjema</li><li>Vi oppdaterer meny, priser og åpningstider for deg</li></ul>
       </li>
@@ -280,12 +271,13 @@
         <h3>Pluss</h3>
         <p class="plan-tag">For deg som vil ha alt ordnet</p>
         <p class="plan-intro">Halv pris for de 5 første kundene</p>
-        <p class="plan-price"><b>4 995&nbsp;kr</b> <s aria-label="Vanlig pris 9 990 kr">9 990&nbsp;kr</s> én gang</p>
+        <p class="plan-price"><b>4 995&nbsp;kr</b> <s>9 990&nbsp;kr</s> én gang</p>
         <p class="plan-mnd">+ 399&nbsp;kr/mnd for drift, domene og endringer</p>
         <ul class="plan-list"><li>Alt i Standard</li><li>Flere sider etter behov</li><li>Hjelp med domene og e-post</li><li>IT-støtte rundt nettsiden</li><li>Raskere hjelp når noe skal endres</li></ul>
       </li>
     </ul>
-    <p class="plans-more">Introtilbudet gjelder de 5 første kundene totalt, uansett pakke. Månedsprisen er den samme. Alle detaljer, også om garantien og SMS-endringer, står i <a href="/vilkar/">vilkårene</a>. Usikker på hvilken pakke som passer? <a href="/verktoy/#pris">Svar på noen spørsmål</a>, eller <a href="/kontakt/">spør oss</a>, så får du en fast pris etter første prat. Praten er gratis.</p>
+    <p class="plans-facts">Ingen bindingstid · Domenet og siden er dine · Minst 90 på Google PageSpeed, ellers fikser vi det gratis · Endringer på SMS samme dag</p>
+    <p class="plans-more">Introtilbudet gjelder de 5 første kundene totalt. Alt står i <a href="/vilkar/">vilkårene</a>.</p>
   </div>
 </section>
 
