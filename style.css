@@ -726,3 +726,40 @@
     .ex-phones .phone{width:200px;height:433px}
     .ex-phones figure{transform:none}
   }
+
+/* Inspirert av nettsidesandnes.no: løpebånd, tekst + skjema, «trenger du ny nettside?» */
+.ticker{background:var(--sun);overflow:hidden;border-block:1px solid rgba(20,27,51,.08)}
+.ticker-track{display:flex;width:max-content;animation:ticker 38s linear infinite}
+.ticker ul{display:flex;gap:3rem;list-style:none;margin:0;padding:1.15rem 1.5rem 1.15rem 0;flex:none}
+.ticker li{display:flex;align-items:center;gap:.55rem;font-weight:650;font-size:1.15rem;color:var(--ink);white-space:nowrap}
+.ticker svg{width:20px;height:20px;flex:none}
+.ticker:hover .ticker-track{animation-play-state:paused}
+@keyframes ticker{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.ticker-track{animation:none;width:auto;justify-content:center}.ticker ul{flex-wrap:wrap;justify-content:center;gap:.6rem 2rem;padding:1rem}.ticker ul[aria-hidden]{display:none}}
+.intro-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:3.5rem;align-items:start}
+.intro-text h2{font-size:clamp(2rem,4vw,3.1rem);line-height:1.05;letter-spacing:-.025em;max-width:16ch;margin-bottom:1.4rem}
+.intro-text h3{font-size:clamp(1.5rem,2.6vw,2.1rem);letter-spacing:-.02em;margin:2.6rem 0 1rem}
+.intro-text p{font-size:1.1rem;color:var(--muted);max-width:60ch;margin:0 0 1rem}
+.intro-text .btn{margin-top:.8rem}
+form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(20,27,51,.45);padding:1.8rem;gap:1rem}
+.intro-card .card-title{font-size:1.75rem;line-height:1.1;letter-spacing:-.02em;margin:0 0 .5rem}
+.intro-card .card-sub{color:var(--muted);margin:0}
+.yn{border:0;padding:0;margin:0;display:flex;gap:1.4rem;align-items:center;flex-wrap:wrap}
+.yn legend{font-weight:600;font-size:.95rem;margin-bottom:.4rem;width:100%}
+.yn label{display:flex;align-items:center;gap:.45rem;font-weight:500}
+.yn input{width:1.15rem;height:1.15rem;margin:0;accent-color:var(--ink)}
+.sit-box{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:3rem;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:28px;padding:clamp(1.6rem,4vw,3.5rem);overflow:hidden}
+.sit-box h2{font-size:clamp(2rem,3.8vw,2.9rem);line-height:1.05;letter-spacing:-.025em;max-width:13ch}
+.sits{list-style:none;margin:1.8rem 0 2rem;padding:0;display:grid;gap:.9rem}
+.sits li{display:flex;gap:1.1rem;align-items:flex-start;padding:1.1rem 1.3rem;border:1px solid var(--line);border-radius:18px;background:var(--bg)}
+.sits h3{font-size:1.15rem;margin:0 0 .2rem}
+.sits p{margin:0;color:var(--muted)}
+.sit-ic{flex:none;width:48px;height:48px;border-radius:14px;background:var(--sun);display:grid;place-items:center;color:var(--ink)}
+.sit-ic svg{width:24px;height:24px}
+.btn-ink{background:var(--ink);color:var(--paper);border:2px solid var(--ink)}
+.btn-ink:hover{background:#000;border-color:#000}
+.sit-visual{position:relative;display:grid;place-items:center;min-height:520px;margin:0}
+.sit-visual::before{content:"";position:absolute;width:380px;height:380px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#FFD08A,var(--sun) 70%)}
+.sit-visual .phone{position:relative}
+@media (max-width:900px){.intro-grid,.sit-box{grid-template-columns:1fr}form.intro-card{position:static}.sit-visual{display:none}}
+@media (max-width:560px){.intro-card .row{grid-template-columns:1fr}.ticker li{font-size:1rem}}
