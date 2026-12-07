@@ -766,3 +766,18 @@ form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid v
 .norge-photo img{display:block;width:100%;height:auto;aspect-ratio:1200/460;object-fit:cover;border-radius:24px;background:var(--blue-tint)}
 @media (max-width:900px){.intro-grid,.sit-box{grid-template-columns:1fr}form.intro-card{position:static}.sit-visual{display:none}}
 @media (max-width:560px){.intro-card .row{grid-template-columns:1fr}.ticker li{font-size:1rem}}
+
+/* Person med skilt (bilde fra Unsplash, skiltet tegnes i HTML) */
+.sign-visual{position:relative;min-height:0;width:100%;max-width:440px;margin:0 auto;aspect-ratio:2/3;border-radius:24px;overflow:hidden;background:#d9d9d9}
+.sign-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sign{position:absolute;left:37.5%;top:27.7%;width:50%;height:46.6%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6%;text-align:center;color:var(--ink);padding:4%;container-type:inline-size}
+.sign p{margin:0}
+.sign-ring{position:relative;width:46%;aspect-ratio:1}
+.sign-ring svg{width:100%;height:100%}
+.sign-ring circle{fill:#E8F7EE;stroke:#0CA678;stroke-width:3}
+.sign-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:15cqi;color:#0B7A57}
+.sign-title{font-weight:800;font-size:9cqi;line-height:1.15}
+.sign-note{font-size:6.2cqi;color:var(--muted);line-height:1.3}
+.sign-brand{display:flex;align-items:center;gap:.3em;font-weight:750;font-size:7cqi}
+.sign-brand img{width:1.3em;height:1.3em}
+@media (max-width:900px){.sit-visual.sign-visual{display:block;margin-top:2rem}}
