@@ -795,3 +795,6 @@ form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid v
 .sign-lock path{fill:none;stroke:#0B7A57;stroke-width:2.4;stroke-linecap:round}
 @media (max-width:900px){.why-grid{grid-template-columns:1fr}}
 .sign-man .sign-ring{width:30%}.sign-man .sign-mid{font-size:13cqi}.sign-man .sign-note{font-size:7cqi}.sign-man .sign-brand{display:none}
+.head-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:3rem;align-items:center}
+.head-photo{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:24px;background:var(--blue-tint)}
+@media (max-width:900px){.head-split{grid-template-columns:1fr;gap:1.8rem}}
