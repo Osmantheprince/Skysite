@@ -788,7 +788,7 @@ form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid v
 .why-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:3rem;align-items:center}
 .why-grid .promises{grid-template-columns:1fr}
 .sign-man{aspect-ratio:2/3}
-.sign-man .sign{left:44%;top:28.7%;width:44%;height:47.3%;background:rgba(255,255,255,.55);border-radius:2px}
+.sign-man .sign{left:auto;top:auto;right:5%;bottom:4%;width:50%;height:auto;aspect-ratio:4/5;background:#fff;border-radius:18px;box-shadow:0 24px 50px -20px rgba(20,27,51,.55)}
 .sign-mid{font-size:14cqi}
 .sign-lock circle{fill:#E8F7EE;stroke:#0CA678}
 .sign-lock rect{fill:#0CA678}
