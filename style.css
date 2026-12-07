@@ -785,12 +785,13 @@ form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid v
 .sign-clock path{fill:none;stroke:#0B7A57;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .sign-title{display:flex;flex-direction:column-reverse}
 .sign-big{font-size:19cqi;line-height:1;letter-spacing:-.03em}
-.why-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:3rem;align-items:center}
-.why-grid .promises{grid-template-columns:1fr}
-.sign-man{aspect-ratio:2/3}
-.sign-man .sign{left:auto;top:auto;right:5%;bottom:4%;width:50%;height:auto;aspect-ratio:4/5;background:#fff;border-radius:18px;box-shadow:0 24px 50px -20px rgba(20,27,51,.55)}
+.why-grid{display:grid;grid-template-columns:1fr;gap:2.5rem}
+
+.sign-man{aspect-ratio:700/467;max-width:none;order:-1}
+.sign-man .sign{left:23.6%;top:48.3%;width:19.4%;height:19%;background:#fff;border-radius:2px;gap:4%;padding:2%}
 .sign-mid{font-size:14cqi}
 .sign-lock circle{fill:#E8F7EE;stroke:#0CA678}
 .sign-lock rect{fill:#0CA678}
 .sign-lock path{fill:none;stroke:#0B7A57;stroke-width:2.4;stroke-linecap:round}
 @media (max-width:900px){.why-grid{grid-template-columns:1fr}}
+.sign-man .sign-ring{width:30%}.sign-man .sign-mid{font-size:13cqi}.sign-man .sign-note{font-size:7cqi}.sign-man .sign-brand{display:none}
