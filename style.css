@@ -922,3 +922,26 @@ main#innhold{max-width:none;margin:1rem 14px 0}
   .hero-center .points li{background:transparent;border:0;padding:.2rem .4rem}
   .glass-footer{background:#141B33}
 }
+/* Mobil i RS Auto-stil: full bredde, flat meny, mørk venstrestilt topp */
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .top{background:#141B33;border:0}
+  .top .wrap{width:100%;max-width:none;height:60px;padding:0 12px 0 16px;border-radius:0;border:0;box-shadow:none;background:#141B33;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .top .brand,.top:not(.scrolled) .brand{color:#fff}
+  .top .menu-btn{color:#fff}
+  .top .btn-sun{background:var(--sun);color:var(--ink);min-height:38px;padding:0 .9rem;border-radius:8px;font-size:.92rem}
+  .hero-center{background:#141B33;color:#fff;text-align:left;padding:1.6rem 0 2rem}
+  .hero-center h1{color:#fff;margin:0;font-size:clamp(2rem,8.6vw,2.4rem)}
+  .hero-center h1 .hl{background:linear-gradient(transparent 62%,rgba(255,181,71,.85) 62%,rgba(255,181,71,.85) 90%,transparent 90%)}
+  .hero-center .lead{color:rgba(255,255,255,.78);margin:1rem 0 0;max-width:none}
+  .hero-center .points{justify-content:flex-start;gap:.4rem 1rem;margin-top:1.2rem}
+  .hero-center .points li{padding:0;color:#fff}
+  .hero-center .points li b{color:#fff}
+  .hero-center .points .ic{width:22px;height:22px;border-radius:6px}
+  .hero-center .actions{align-items:stretch}
+  .hero-center .actions .btn{border-radius:8px;min-height:52px}
+  .hero-center .btn-ink{background:#fff;color:var(--ink)}
+  .btn,.plan,.sits li,.perk,.faq-cards details,form.intro-card,.sit-box{border-radius:10px}
+  .plans{max-width:none}
+  .block{padding-top:2.6rem;padding-bottom:2.6rem}
+}
