@@ -781,7 +781,7 @@ form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid v
 .sign-brand{display:flex;align-items:center;gap:.3em;font-weight:750;font-size:7cqi}
 .sign-brand img{width:1.3em;height:1.3em}
 @media (max-width:900px){.sit-visual.sign-visual{display:block;margin-top:2rem}}
-.sign-clock circle{fill:#FFF4DE;stroke:var(--sun)}
-.sign-clock path{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.sign-clock circle{fill:#E8F7EE;stroke:#0CA678}
+.sign-clock path{fill:none;stroke:#0B7A57;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .sign-title{display:flex;flex-direction:column-reverse}
 .sign-big{font-size:19cqi;line-height:1;letter-spacing:-.03em}
