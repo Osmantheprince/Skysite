@@ -870,3 +870,12 @@ body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;ba
   linear-gradient(180deg,#FFF6EA,#EEF3FF 50%,#EAF5FF)}
 /* Bare frostet glass: ingen fargeskyer eller prikker i toppen */
 .hero-center::before,.hero-center::after,.hero-center .wrap::before{display:none}
+/* Nøytral glassbakgrunn uten farger */
+body{background:#ECEEF2}
+body::before{background:
+  radial-gradient(900px 600px at 10% 0%, rgba(255,255,255,.95), transparent 60%),
+  radial-gradient(800px 600px at 90% 30%, rgba(255,255,255,.8), transparent 60%),
+  radial-gradient(900px 700px at 30% 90%, rgba(255,255,255,.7), transparent 60%),
+  linear-gradient(160deg,#F4F5F8 0%,#E6E9EF 55%,#EEF0F4 100%)}
+form.intro-card,.plan,.sit-box,.sits li,.perk,.faq-cards details,.features.tiles li,.cta-bar,.ticker{background:rgba(255,255,255,.6);border-color:rgba(255,255,255,.95)}
+.ticker svg{color:var(--ink)}
