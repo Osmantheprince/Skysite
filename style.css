@@ -863,8 +863,8 @@ form.intro-card,.plan,.sit-box,.sits li,.perk,.faq-cards details,.features.tiles
 /* Fast fargebakgrunn som også virker på iPhone (Safari støtter ikke background-attachment:fixed) */
 body{background:#F6F2FF}
 body::before{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:
-  radial-gradient(70vmax 55vmax at 0% 0%, rgba(255,181,71,.55), transparent 60%),
-  radial-gradient(60vmax 55vmax at 100% 18%, rgba(91,140,255,.48), transparent 60%),
-  radial-gradient(70vmax 60vmax at 10% 75%, rgba(255,120,150,.30), transparent 60%),
-  radial-gradient(70vmax 60vmax at 95% 95%, rgba(120,210,190,.38), transparent 60%),
+  radial-gradient(800px 600px at 5% 8%, rgba(255,181,71,.45), transparent 60%),
+  radial-gradient(700px 600px at 95% 20%, rgba(91,140,255,.40), transparent 60%),
+  radial-gradient(800px 700px at 20% 70%, rgba(255,120,150,.22), transparent 60%),
+  radial-gradient(800px 700px at 85% 85%, rgba(120,210,190,.28), transparent 60%),
   linear-gradient(180deg,#FFF6EA,#F3F0FF 50%,#EEF6FF)}
