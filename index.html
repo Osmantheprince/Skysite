@@ -204,7 +204,6 @@
         <label><input type="radio" name="Har nettside" value="Nei"> Nei</label>
       </fieldset>
       <label>Melding <span class="opt">(valgfritt)</span><textarea name="Melding" rows="3" placeholder="Hva driver dere med?"></textarea></label>
-      <div class="h-captcha" data-captcha="true"></div>
       <button class="btn btn-sun" type="submit">Send melding</button>
       <p class="status" id="takk" role="status" aria-live="polite"></p>
       <p class="note">Vi bruker opplysningene kun til å svare deg. <a href="/personvern.html">Personvern</a>.</p>
@@ -433,15 +432,6 @@
 (function () {
   var map = {"#eksempler":"/eksempler/","#dette-far-du":"/tjenester/","#slik":"/slik-foregar-det/","#faq":"/sporsmal/","#om-oss":"/om-oss/","#kontakt":"/kontakt/","#takk":"/kontakt/#takk"};
   if (map[location.hash]) location.replace(map[location.hash]);
-})();
-</script>
-<script>
-// Last hCaptcha først når noen begynner å fylle ut skjemaet, så forsiden holder seg rask.
-(function () {
-  var f = document.getElementById("kontaktskjema"); if (!f) return;
-  function load() { f.removeEventListener("focusin", load); var s = document.createElement("script"); s.src = "https://web3forms.com/client/script.js"; s.async = true; document.body.appendChild(s); }
-  f.addEventListener("focusin", load);
-  if (location.hash === "#takk") load();
 })();
 </script>
 </main>
