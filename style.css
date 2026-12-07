@@ -817,3 +817,24 @@ form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid v
 .btn-gold:hover{background:#ffa726;border-color:#ffa726}
 .hero-center .points .ic{background:var(--sun)}
 .hero-center h1{max-width:22ch}
+
+/* Glass-stil: fargerik bakgrunn med frostede kort oppå */
+body{background:
+  radial-gradient(800px 600px at 5% 8%, rgba(255,181,71,.45), transparent 60%),
+  radial-gradient(700px 600px at 95% 20%, rgba(91,140,255,.40), transparent 60%),
+  radial-gradient(800px 700px at 20% 70%, rgba(255,120,150,.22), transparent 60%),
+  radial-gradient(800px 700px at 85% 85%, rgba(120,210,190,.28), transparent 60%),
+  linear-gradient(180deg,#FFF6EA,#F3F0FF 50%,#EEF6FF);
+  background-attachment:fixed}
+.hero-center{position:relative;isolation:isolate;overflow:hidden}
+.hero-center::before,.hero-center::after{content:"";position:absolute;z-index:-1;border-radius:50%;filter:blur(60px);opacity:.55;animation:blob 18s ease-in-out infinite alternate;pointer-events:none}
+.hero-center::before{width:520px;height:520px;left:-140px;top:-120px;background:radial-gradient(circle,#FFB547,transparent 70%)}
+.hero-center::after{width:560px;height:560px;right:-160px;top:40px;background:radial-gradient(circle,#7FA4FF,transparent 70%);animation-delay:-9s}
+.hero-center .wrap{position:relative}
+.hero-center .wrap::before{content:"";position:absolute;inset:-40px -10%;z-index:-1;pointer-events:none;background-image:radial-gradient(rgba(20,27,51,.09) 1px,transparent 1.2px);background-size:22px 22px;-webkit-mask-image:radial-gradient(ellipse at center,#000 30%,transparent 72%);mask-image:radial-gradient(ellipse at center,#000 30%,transparent 72%)}
+@keyframes blob{0%{transform:translate(0,0) scale(1)}50%{transform:translate(60px,40px) scale(1.12)}100%{transform:translate(-30px,80px) scale(.95)}}
+@media (prefers-reduced-motion:reduce){.hero-center::before,.hero-center::after{animation:none}}
+form.intro-card,.plan,.sit-box,.sits li,.perk,.faq-cards details,.features.tiles li,.cta-bar,.ticker{background:rgba(255,255,255,.55);-webkit-backdrop-filter:blur(18px) saturate(160%);backdrop-filter:blur(18px) saturate(160%);border:1px solid rgba(255,255,255,.75);box-shadow:0 20px 50px -30px rgba(20,27,51,.35),inset 0 1px 0 rgba(255,255,255,.8)}
+.plan.plan-pop{background:rgba(255,255,255,.7);border:2px solid var(--ink)}
+.ticker{background:rgba(255,255,255,.45);border-width:1px 0;margin:2rem 0}
+.ticker svg{color:#E89B1F}
