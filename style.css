@@ -916,3 +916,10 @@ main#innhold{max-width:none;margin:1rem 14px 0}
   .hero-center .actions .btn{min-height:52px}
   .plans{max-width:none}
 }
+/* Tydeligere knapper: helfarge, skarp kant, uten glansstripe */
+.btn-ink,.top .btn-sun{background:#141B33;color:#fff;border:1px solid #141B33;box-shadow:0 8px 20px -10px rgba(20,27,51,.7)}
+.btn-gold{background:#FFB547;color:#141B33;border:1px solid #E89B1F;box-shadow:0 8px 20px -10px rgba(232,155,31,.8)}
+.btn-ink::before,.btn-gold::before,.top .btn-sun::before{display:none}
+.hero-center .actions .btn{min-height:56px;padding:0 1.8rem;font-size:1.05rem;font-weight:700}
+.btn-ink:hover,.top .btn-sun:hover{background:#000}
+.btn-gold:hover{background:#FFA726}
