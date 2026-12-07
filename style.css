@@ -904,3 +904,7 @@ main#innhold{max-width:none;margin:1rem 14px 0}
 .cta-bar .field,.cta-bar button[type=submit],.cta-bar .sms,.cta-bar .ring{min-height:40px;border-radius:10px;font-size:.95rem}
 .cta-bar .badge{width:40px}.cta-bar .badge img{width:24px;height:24px}
 .cta-bar .x{width:32px;height:32px;font-size:1.3rem}
+.cta-bar{padding:.3rem 1rem calc(.3rem + env(safe-area-inset-bottom))}
+.cta-bar form{background:transparent;padding:0;border-radius:0}
+.cta-bar .field,.cta-bar button[type=submit],.cta-bar .sms,.cta-bar .ring{min-height:38px}
+.cta-bar .badge{width:38px}
