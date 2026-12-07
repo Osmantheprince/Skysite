@@ -798,3 +798,22 @@ form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid v
 .head-split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,460px);gap:3rem;align-items:center}
 .head-photo{display:block;width:100%;height:auto;aspect-ratio:5/4;object-fit:cover;border-radius:24px;background:var(--blue-tint)}
 @media (max-width:900px){.head-split{grid-template-columns:1fr;gap:1.8rem}}
+
+/* Sentrert, konkret toppseksjon */
+.hero-center{text-align:center;padding:5rem 0 4.5rem}
+.hero-center .eyebrow{justify-content:center}
+.hero-center h1{max-width:18ch;margin-inline:auto;font-size:clamp(2.4rem,5.4vw,4.6rem)}
+.hero-center .lead{max-width:52ch;margin:1.6rem auto 0;font-size:clamp(1.1rem,1.6vw,1.3rem);color:var(--ink);font-weight:500}
+.hero-center .points{border:0;padding:0;margin:2.6rem auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:1rem 2.2rem;text-align:left;max-width:1000px}
+.hero-center .points li{align-items:center}
+.hero-center .points b{margin:0}
+.hero-center .actions{justify-content:center;margin-top:2.6rem;display:flex;gap:.8rem;flex-wrap:wrap}
+@media (max-width:640px){.hero-center{padding:3rem 0 3rem}.hero-center .points{flex-direction:column;align-items:flex-start;max-width:340px}}
+/* Større logo i toppen */
+.top .brand{font-size:1.6rem;gap:.7rem}
+.top .brand img{width:46px;height:46px}
+@media (max-width:640px){.top .brand{font-size:1.35rem}.top .brand img{width:38px;height:38px}}
+.btn-gold{background:var(--sun);color:var(--ink);border:2px solid var(--sun)}
+.btn-gold:hover{background:#ffa726;border-color:#ffa726}
+.hero-center .points .ic{background:var(--sun)}
+.hero-center h1{max-width:22ch}
