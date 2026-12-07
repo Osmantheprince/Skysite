@@ -908,3 +908,17 @@ main#innhold{max-width:none;margin:1rem 14px 0}
 .cta-bar form{background:transparent;padding:0;border-radius:0}
 .cta-bar .field,.cta-bar button[type=submit],.cta-bar .sms,.cta-bar .ring{min-height:38px}
 .cta-bar .badge{width:38px}
+/* Mobil: rent og enkelt, uten glass og mørk bakgrunn */
+@media (max-width:640px){
+  body{background:#F7F7F4}
+  body::before,body::after{display:none}
+  main#innhold{margin:0;border-radius:0;border:0;box-shadow:none;background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .top:not(.scrolled) .links a,.top:not(.scrolled) .brand{color:var(--ink)}
+  form.intro-card,.plan,.sit-box,.sits li,.perk,.faq-cards details,.features.tiles li,.ticker{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border:1px solid #E7E5DF;box-shadow:none}
+  .cta-bar{background:#fff;-webkit-backdrop-filter:none;backdrop-filter:none;border:0;border-top:1px solid #E7E5DF;box-shadow:0 -4px 16px rgba(20,27,51,.06)}
+  .btn-ink,.btn-gold,.top .btn-sun{background:var(--ink);border:0;box-shadow:none;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .btn-gold{background:var(--sun);color:var(--ink)}
+  .btn-ink::before,.btn-gold::before,.top .btn-sun::before,.btn-ink::after,.btn-gold::after,.top .btn-sun::after{display:none}
+  .hero-center .points li{background:transparent;border:0;padding:.2rem .4rem}
+  .glass-footer{background:#141B33}
+}
