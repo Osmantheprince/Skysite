@@ -822,7 +822,7 @@ form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid v
 body{background:
   radial-gradient(800px 600px at 5% 8%, rgba(255,181,71,.45), transparent 60%),
   radial-gradient(700px 600px at 95% 20%, rgba(91,140,255,.40), transparent 60%),
-  radial-gradient(800px 700px at 20% 70%, rgba(255,120,150,.22), transparent 60%),
+  radial-gradient(800px 700px at 20% 70%, rgba(120,170,255,.22), transparent 60%),
   radial-gradient(800px 700px at 85% 85%, rgba(120,210,190,.28), transparent 60%),
   linear-gradient(180deg,#FFF6EA,#F3F0FF 50%,#EEF6FF);
   background-attachment:fixed}
