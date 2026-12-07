@@ -785,3 +785,12 @@ form.intro-card{position:sticky;top:6.5rem;border-radius:24px;border:1px solid v
 .sign-clock path{fill:none;stroke:#0B7A57;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
 .sign-title{display:flex;flex-direction:column-reverse}
 .sign-big{font-size:19cqi;line-height:1;letter-spacing:-.03em}
+.why-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:3rem;align-items:center}
+.why-grid .promises{grid-template-columns:1fr}
+.sign-man{aspect-ratio:500/656}
+.sign-man .sign{left:28.6%;top:30.05%;width:57%;height:61.9%;transform:rotate(5.8deg);transform-origin:50% 50%}
+.sign-mid{font-size:14cqi}
+.sign-lock circle{fill:#E8F7EE;stroke:#0CA678}
+.sign-lock rect{fill:#0CA678}
+.sign-lock path{fill:none;stroke:#0B7A57;stroke-width:2.4;stroke-linecap:round}
+@media (max-width:900px){.why-grid{grid-template-columns:1fr}}
