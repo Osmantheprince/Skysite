@@ -926,3 +926,16 @@ main#innhold{max-width:none;margin:1rem 14px 0}
 .plans-facts{margin:1.6rem 0 0;font-weight:600;color:var(--ink);line-height:1.7}
 /* Fjern ikon-firkantene på undersidene, som på forsiden */
 .features .ic,.features.tiles .ic{display:none}
+/* Mobil: kortere og ryddigere forside */
+@media (max-width:640px){
+  .block{padding-top:2.8rem;padding-bottom:2.8rem}
+  .sit-visual.sign-visual{display:none}
+  .sit-box{padding:1.4rem 1.1rem}
+  .sits{margin:1.2rem 0 1.4rem;gap:.6rem}
+  .sits li{padding:.9rem 1rem}
+  .trio::after{content:"";flex:0 0 1px}
+  .intro-text{display:none}
+  .plan{padding:1.3rem 1.2rem}
+}
+.swipe-hint{display:none;margin:.2rem 0 0;font-size:.9rem;color:var(--muted)}
+@media (max-width:640px){.swipe-hint{display:block}}
