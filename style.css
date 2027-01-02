@@ -939,3 +939,6 @@ main#innhold{max-width:none;margin:1rem 14px 0}
 }
 .swipe-hint{display:none;margin:.2rem 0 0;font-size:.9rem;color:var(--muted)}
 @media (max-width:640px){.swipe-hint{display:block}}
+/* Tillitslinje under hero-knappene */
+.hero-trust{margin:1.3rem auto 0;font-size:.95rem;font-weight:600;color:var(--muted,#5a6275);letter-spacing:.01em}
+@media (max-width:640px){.hero-trust{font-size:.88rem;margin-top:1rem}}
